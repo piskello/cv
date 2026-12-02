@@ -345,6 +345,7 @@ In collaboration with IUAV and AIAP; data visualisation projects from public ope
 <!-- sync:events:start -->
 ## Public talks
 @years 2026  
+*L'AI al MAXXI. Tra accessibilità, libertà interpretativa e creativa* MAXXI, Rome (IT)
 *Data is not enough* Eurac, Bolzano (IT)
 *Dati sensibili: la rilevanza del design tra passato, presente e futuro* Technology Biennale, Turin (IT)  
 *Dati dal basso* MADE Program, Reggio Emilia (IT)  
